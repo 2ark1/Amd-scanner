@@ -1,0 +1,7 @@
+services:
+  - type: web
+    name: amd-kill-zone-scanner
+    env: python
+    buildCommand: pip install -r requirements.txt
+    startCommand: gunicorn scanner:app
+    plan: free
